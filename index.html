@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Sender V2</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-aurora"></div>
+
+    <div class="container">
+        <div class="header">
+            <h2>🚀 OTP SENDER</h2>
+            <p>Enter details to start the process</p>
+        </div>
+        
+        <div class="form-controls">
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="text" id="phone" placeholder="e.g., 9xxxxxxxxx">
+            </div>
+            <div class="input-group">
+                <label for="count">Number of OTPs</label>
+                <input type="number" id="count" min="1" max="200" value="1">
+            </div>
+            <div class="input-group">
+                <label for="delay">Delay (ms)</label>
+                <input type="number" id="delay" min="100" value="500">
+            </div>
+            <button id="sendBtn">Launch Attack</button>
+        </div>
+
+        <div class="output-section">
+             <div class="progress-container" id="progressContainer">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div class="log-box" id="logBox"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
